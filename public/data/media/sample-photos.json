@@ -1,0 +1,60 @@
+{
+  "photos": [
+    {
+      "id": "IMG-20230214-WA0001",
+      "url": "https://picsum.photos/400/600?random=1",
+      "date": "2023-02-14",
+      "caption": "Valentine's Day roses 🌹",
+      "source": "whatsapp"
+    },
+    {
+      "id": "IMG-20230225-WA0002",
+      "url": "https://picsum.photos/400/600?random=2",
+      "date": "2023-02-25",
+      "caption": "Our first photo together 💕",
+      "source": "whatsapp"
+    },
+    {
+      "id": "IMG-20230305-WA0003",
+      "url": "https://picsum.photos/400/600?random=3",
+      "date": "2023-03-05",
+      "caption": "Cute puppy we saw today!",
+      "source": "whatsapp"
+    },
+    {
+      "id": "photo_1",
+      "url": "https://picsum.photos/400/600?random=4",
+      "date": "2023-04-26",
+      "caption": "Dinner date selfie 😍",
+      "source": "instagram"
+    },
+    {
+      "id": "photo_2",
+      "url": "https://picsum.photos/400/600?random=5",
+      "date": "2023-05-01",
+      "caption": "Best looking couple ever! 💑",
+      "source": "instagram"
+    },
+    {
+      "id": "photo_3",
+      "url": "https://picsum.photos/400/600?random=6",
+      "date": "2023-05-08",
+      "caption": "8 months anniversary celebration",
+      "source": "instagram"
+    },
+    {
+      "id": "IMG-20230420-WA0004",
+      "url": "https://picsum.photos/400/600?random=7",
+      "date": "2023-04-20",
+      "caption": "Surprise delivery! 🎁",
+      "source": "whatsapp"
+    },
+    {
+      "id": "IMG-20230310-WA0005",
+      "url": "https://picsum.photos/400/600?random=8",
+      "date": "2023-03-10",
+      "caption": "Celebrating the new job! 🎉",
+      "source": "whatsapp"
+    }
+  ]
+}
